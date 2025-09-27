@@ -9,15 +9,16 @@ int main(int argc, char *argv[]) {
     int randomNumber = (rand() % 100) + 1;
 
     int guess;
-    _Bool isPlaying = true;
+    _Bool isCorrectAnswer = true;
     printf("Guess a random number between 1 and 100\n");
     scanf("%d", &guess);
 
-    while (isPlaying) {
+    while (!isCorrectAnswer) {
 
         if (randomNumber == guess) {
             printf("You guessed the correct number");
-            isPlaying = false;
+            break;
+
         } else if (randomNumber > guess) {
             printf("it is greate than %d", guess);
 
