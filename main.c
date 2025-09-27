@@ -9,27 +9,28 @@ int main(int argc, char *argv[]) {
     int randomNumber = (rand() % 100) + 1;
 
     int guess;
-    _Bool isCorrectAnswer = true;
+    _Bool isCorrectAnswer = 0;
     printf("Guess a random number between 1 and 100\n");
     scanf("%d", &guess);
 
     while (!isCorrectAnswer) {
 
-        if (randomNumber == guess) {
-            printf("You guessed the correct number");
-            break;
-
-        } else if (randomNumber > guess) {
+        if (randomNumber > guess) {
             printf("it is greate than %d", guess);
 
         } else if (randomNumber < guess) {
             printf("it is less than %d", guess);
 
-        } else if (randomNumber >= 0 || randomNumber < 100) {
+        } else if (guess >= 0 || guess < 100) {
             printf("the number should be between 1 and 100");
 
-        } else {
-            printf("invalid input");
+        
+         
+        } else if (randomNumber == guess) {
+            printf("You guessed the correct number");
+            break;
+        printf("Invalid input");
+
         }
 
     }
