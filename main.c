@@ -11,26 +11,29 @@ int main(int argc, char *argv[]) {
     int guess;
     _Bool isCorrectAnswer = 0;
     printf("Guess a random number between 1 and 100\n");
-    scanf("%d", &guess);
 
     while (!isCorrectAnswer) {
 
+        scanf("%d", &guess);
+
         if (randomNumber > guess) {
-            printf("it is greate than %d", guess);
+            printf("it is greater than %d:\n", guess);
+            printf("Guess a random number between 1 and 100\n");
 
         } else if (randomNumber < guess) {
-            printf("it is less than %d", guess);
+            printf("It is less than %d\n", guess);
+            printf("Guess a random number between 1 and 100\n");
 
-        } else if (guess >= 0 || guess < 100) {
-            printf("the number should be between 1 and 100");
+        } else if (!(guess >= 0 || guess < 100)) {
+            printf("the number should be between 1 and 100\n");
+            printf("Guess a random number between 1 and 100\n");
 
-        
-         
+
+
         } else if (randomNumber == guess) {
-            printf("You guessed the correct number");
+            printf("You guessed the correct number\n");
             break;
-        printf("Invalid input");
-
+            printf("Invalid input\n");
         }
 
     }
