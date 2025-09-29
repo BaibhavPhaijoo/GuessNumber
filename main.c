@@ -16,7 +16,13 @@ int main(int argc, char *argv[]) {
 
         scanf("%d", &guess);
 
-        if (randomNumber > guess) {
+        if (randomNumber == guess) {
+            printf("You guessed the correct number\n");
+            isCorrectAnswer = 1;
+            break;
+        }
+
+        else if (randomNumber > guess) {
             printf("it is greater than %d:\n", guess);
             printf("Guess a random number between 1 and 100\n");
 
@@ -24,17 +30,16 @@ int main(int argc, char *argv[]) {
             printf("It is less than %d\n", guess);
             printf("Guess a random number between 1 and 100\n");
 
-        } else if (!(guess >= 0 || guess < 100)) {
+        } else if (guess <= 0 || guess > 100) {
             printf("the number should be between 1 and 100\n");
             printf("Guess a random number between 1 and 100\n");
 
 
-
-        } else if (randomNumber == guess) {
-            printf("You guessed the correct number\n");
-            break;
+        } else {
             printf("Invalid input\n");
-        }
+        } 
+
+
 
     }
 
