@@ -17,7 +17,7 @@ int main(int argc, char *argv[]) {
         scanf("%d", &guess);
 
         if (randomNumber == guess) {
-            printf("You guessed the correct number\n");
+            printf("You guessed the correct number. The correct number is %d\n",guess);
             isCorrectAnswer = 1;
             break;
         }
